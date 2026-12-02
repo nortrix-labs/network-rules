@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-12-01T02:34:51.672962+00:00",
+  "built_at": "2026-12-02T10:59:40.643395+00:00",
   "builder_revision": "a0922175db8ba51702c82c8afb8b915b74bc8faa",
-  "domain_count": 262988,
+  "domain_count": 261058,
   "sources": {
     "hagezi-pro": {
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro-onlydomains.txt",
-      "sha256": "0a2ad8063eefb2f8c1345acf1cd71b4354a7682e9d214109230cd26d4bae6f68",
-      "domain_count": 227295
+      "sha256": "6d89fcbeac8dde6751d8066406eefc55178ff30b991c1f2671d855e930e427a7",
+      "domain_count": 224009
     },
     "anti-ad": {
       "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge.txt",
@@ -36,5 +36,5 @@
     "ts.net",
     "www.apple.com"
   ],
-  "feed_sha256": "ee2e773d450e7f2d2c5cbff67bdd4070f822acb18458d7fcce303ad89f4bb406"
+  "feed_sha256": "448c018d34da5735212a8e8645e1f1d91504ad9dae7d0b9b9e5233216c2f9ca0"
 }
